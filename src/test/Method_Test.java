@@ -9,9 +9,14 @@ public class Method_Test {
 		System.out.println("Addition is " + c);
 	}
 	
+	void substraction(int a , int b) {
+		int c = a - b;
+		System.out.println("Subs is " + c);
+	}
+	
 	public static void main(String[] args) {
 	Method_Test caller = new Method_Test();
 	caller.addition();
-	
+	caller.substraction(30, 5);
 	}
 }
